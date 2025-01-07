@@ -7,7 +7,7 @@ Libraries are where types and functions are created using c#.
 Mapping files are where functions and types are defined using key words, such as defining that the variable 'int' refers to 'Jint' and its functions.
 
 ## Libraries:
-* common.cs
+* [common.cs](https://github.com/Ethmon/JE-imports/wiki/common.cs)
 * io.cs
 * ASheets.cs
 * UILib.cs
