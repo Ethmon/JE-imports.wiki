@@ -3,7 +3,7 @@ Adds:
 * Jdouble
 * Jstring
 
-## USE
+## Use
 this is the basic library that adds intiger, double, an string types.
 
 ## Current implementers
