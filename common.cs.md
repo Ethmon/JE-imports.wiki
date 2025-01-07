@@ -1,5 +1,5 @@
 Adds:
-* Jint
+* [Jint](https://github.com/Ethmon/JE-imports/wiki/Jint)
 * Jdouble
 * Jstring
 
